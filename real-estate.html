@@ -1,17 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>SV Media — Real Estate</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600&family=Jost:ital,wght@0,200;0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="real-estate.css">
 </head>
 <body>
 
   <nav>
-    <a class="nav-logo" href="index.html"><span>SV</span> Media</a>
+    <a class="nav-logo" href="index.html">
+      <span class="nav-logo-text">SV Media</span>
+      <span class="nav-logo-sub">Freelance Photographer</span>
+    </a>
     <ul class="nav-links">
       <li><a href="real-estate.html" class="active">Real Estate</a></li>
       <li><a href="food-product.html">Food &amp; Product</a></li>
@@ -20,26 +23,26 @@
     </ul>
   </nav>
 
-  <section class="hero">
-    <div class="hero-text">
-      <p class="hero-eyebrow">Real Estate Photography</p>
-      <h1 class="hero-title">Spaces that<br><em>sell themselves</em></h1>
-      <p class="hero-desc">Every property has a story worth telling. I capture architecture, light, and atmosphere to help listings stand out — from intimate interiors to sweeping aerial perspectives.</p>
-      <a href="#gallery" class="hero-cta">View Portfolio →</a>
-    </div>
-    <div class="hero-image">
-      <div class="photo-grid">
-        <div class="photo-block"></div>
-        <div class="photo-block"></div>
-        <div class="photo-block"></div>
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <div>
+        <p class="section-eyebrow">Portfolio</p>
+        <h1 class="page-title">Real Estate</h1>
+      </div>
+      <div class="page-hero-right">
+        <p class="page-desc">Every property has a story worth telling. I capture architecture, light, and atmosphere to help listings stand out — from intimate interiors to aerial perspectives.</p>
+        <a href="mailto:info@svmediaco.com" class="page-cta">Book a Shoot →</a>
       </div>
     </div>
   </section>
 
-  <section class="section" id="gallery">
-    <div class="section-header">
-      <h2 class="section-title">Recent Work</h2>
-      <span class="section-label">Real Estate — 2024/25</span>
+  <section class="gallery">
+    <div class="gallery-header">
+      <div>
+        <p class="section-eyebrow">Recent Work</p>
+        <h2 class="section-title">Properties</h2>
+        <div class="teal-line"></div>
+      </div>
     </div>
     <div class="gallery-grid">
       <div class="gallery-item"><span class="label">Lakeview Penthouse</span></div>
@@ -51,23 +54,24 @@
   </section>
 
   <section class="services">
-    <div class="section-header" style="color:var(--cream);">
+    <div>
+      <p class="section-eyebrow">Every Package Includes</p>
       <h2 class="section-title">What's Included</h2>
-      <span class="section-label" style="color:var(--warm-mid);">Every Package</span>
+      <div class="teal-line"></div>
     </div>
     <div class="services-grid">
       <div class="service-card">
-        <div class="service-num">01</div>
+        <div class="service-num">01 —</div>
         <div class="service-name">Interior Photography</div>
         <p class="service-desc">HDR-blended interior shots showcasing natural and artificial light, carefully composed to emphasize space and flow.</p>
       </div>
       <div class="service-card">
-        <div class="service-num">02</div>
-        <div class="service-name">Exterior & Twilight</div>
+        <div class="service-num">02 —</div>
+        <div class="service-name">Exterior &amp; Twilight</div>
         <p class="service-desc">Golden hour and twilight exterior shots that create immediate emotional impact for online listings.</p>
       </div>
       <div class="service-card">
-        <div class="service-num">03</div>
+        <div class="service-num">03 —</div>
         <div class="service-name">Fast Turnaround</div>
         <p class="service-desc">Fully edited, MLS-ready images delivered within 24 hours. Rush options available for time-sensitive listings.</p>
       </div>
@@ -75,9 +79,57 @@
   </section>
 
   <footer>
-    <div class="footer-logo">SV Media</div>
-    <p>Chicago, IL &nbsp;·&nbsp; info@svmediaco.com</p>
-    <p>© 2026 All rights reserved</p>
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo-lg">SV Media</div>
+        <div class="footer-logo-sub">Freelance Photographer</div>
+        <p class="footer-tagline">Solo photography studio based in Chicago. Available for projects across Chicagoland and beyond.</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Navigation</div>
+        <ul class="footer-links">
+          <li><a href="real-estate.html">Real Estate</a></li>
+          <li><a href="food-product.html">Food &amp; Product</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="about.html">About Me</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Socials</div>
+        <ul class="footer-social-links">
+          <li>
+            <a href="https://www.instagram.com/sv_media_co/" target="_blank" rel="noopener noreferrer" class="social-link">
+              <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+              </svg>
+              Instagram
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/seth-veloz-824939119/" target="_blank" rel="noopener noreferrer" class="social-link">
+              <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                <rect x="2" y="9" width="4" height="12"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+              LinkedIn
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <div class="footer-col-title">Contact</div>
+        <p>info@svmediaco.com</p>
+        <p>(331) 245-4709</p>
+        <p style="margin-top:14px;">Chicago, Illinois</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 SV Media Co. All rights reserved.</p>
+      <p>Designed with intention.</p>
+    </div>
   </footer>
 
 </body>

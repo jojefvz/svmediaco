@@ -1,17 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>SV Media — Events</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600&family=Jost:ital,wght@0,200;0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="events.css">
 </head>
 <body>
 
   <nav>
-    <a class="nav-logo" href="index.html"><span>SV</span> Media</a>
+    <a class="nav-logo" href="index.html">
+      <span class="nav-logo-text">SV Media</span>
+      <span class="nav-logo-sub">Freelance Photographer</span>
+    </a>
     <ul class="nav-links">
       <li><a href="real-estate.html">Real Estate</a></li>
       <li><a href="food-product.html">Food &amp; Product</a></li>
@@ -20,15 +23,26 @@
     </ul>
   </nav>
 
-  <section class="hero">
-    <div class="hero-top">
-      <h1 class="hero-title">Events<br><em>Captured</em><br>Forever</h1>
-      <div class="hero-aside">
-        <p class="hero-eyebrow">Event Photography</p>
-        <p class="hero-desc">From intimate gatherings to grand celebrations — I document the moments that matter with authenticity and artistry.</p>
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <div>
+        <p class="section-eyebrow">Portfolio</p>
+        <h1 class="page-title">Events</h1>
+      </div>
+      <div class="page-hero-right">
+        <p class="page-desc">From intimate gatherings to grand celebrations — I document the moments that matter with authenticity and artistry, so you can relive them forever.</p>
+        <a href="mailto:info@svmediaco.com" class="page-cta">Book a Shoot →</a>
       </div>
     </div>
-    <div class="hero-filmstrip">
+  </section>
+
+  <section class="filmstrip-section">
+    <div class="filmstrip-header">
+      <p class="section-eyebrow">Recent Events</p>
+      <h2 class="section-title" style="color: white;">Gallery</h2>
+      <div class="teal-line"></div>
+    </div>
+    <div class="filmstrip">
       <div class="film-frame"><span class="film-label">Weddings</span></div>
       <div class="film-frame"><span class="film-label">Corporate</span></div>
       <div class="film-frame"><span class="film-label">Galas</span></div>
@@ -40,8 +54,9 @@
 
   <section class="event-types">
     <div class="et-header">
-      <h2 class="et-title">Specialties</h2>
-      <span class="et-label">All Events Welcome</span>
+      <p class="section-eyebrow">Specialties</p>
+      <h2 class="section-title">Events I Cover</h2>
+      <div class="teal-line"></div>
     </div>
     <div class="et-list">
       <div class="et-item">
@@ -49,10 +64,7 @@
           <span class="et-num">01</span>
           <span class="et-name">Weddings &amp; Engagements</span>
         </div>
-        <div class="et-tags">
-          <span class="tag">Full Day</span>
-          <span class="tag">2 Photographers</span>
-        </div>
+        <div class="et-tags"><span class="tag">Full Day</span><span class="tag">2 Photographers</span></div>
         <span class="et-arrow">→</span>
       </div>
       <div class="et-item">
@@ -60,10 +72,7 @@
           <span class="et-num">02</span>
           <span class="et-name">Corporate Events</span>
         </div>
-        <div class="et-tags">
-          <span class="tag">Headshots</span>
-          <span class="tag">Conference</span>
-        </div>
+        <div class="et-tags"><span class="tag">Headshots</span><span class="tag">Conference</span></div>
         <span class="et-arrow">→</span>
       </div>
       <div class="et-item">
@@ -71,10 +80,7 @@
           <span class="et-num">03</span>
           <span class="et-name">Galas &amp; Fundraisers</span>
         </div>
-        <div class="et-tags">
-          <span class="tag">Evening</span>
-          <span class="tag">Editorial</span>
-        </div>
+        <div class="et-tags"><span class="tag">Evening</span><span class="tag">Editorial</span></div>
         <span class="et-arrow">→</span>
       </div>
       <div class="et-item">
@@ -82,10 +88,7 @@
           <span class="et-num">04</span>
           <span class="et-name">Brand &amp; Store Openings</span>
         </div>
-        <div class="et-tags">
-          <span class="tag">PR Ready</span>
-          <span class="tag">Same-Day Edit</span>
-        </div>
+        <div class="et-tags"><span class="tag">PR Ready</span><span class="tag">Same-Day Edit</span></div>
         <span class="et-arrow">→</span>
       </div>
       <div class="et-item">
@@ -93,10 +96,7 @@
           <span class="et-num">05</span>
           <span class="et-name">Private Celebrations</span>
         </div>
-        <div class="et-tags">
-          <span class="tag">Flexible Hours</span>
-          <span class="tag">Custom</span>
-        </div>
+        <div class="et-tags"><span class="tag">Flexible Hours</span><span class="tag">Custom</span></div>
         <span class="et-arrow">→</span>
       </div>
     </div>
@@ -105,16 +105,64 @@
   <section class="testimonial">
     <div class="testimonial-quote">
       <div class="quote-mark">"</div>
-      <p class="quote-text">She disappeared into the event and came back with images that made us feel every moment all over again. Absolutely extraordinary work.</p>
+      <p class="quote-text">Seth disappeared into the event and came back with images that made us feel every moment all over again. Absolutely extraordinary work.</p>
       <p class="quote-author">— Sarah M., Corporate Event Director</p>
     </div>
     <div class="testimonial-image"></div>
   </section>
 
   <footer>
-    <div class="footer-logo">SV Media</div>
-    <p>Chicago, IL &nbsp;·&nbsp; info@svmediaco.com</p>
-    <p>© 2026 All rights reserved</p>
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo-lg">SV Media</div>
+        <div class="footer-logo-sub">Freelance Photographer</div>
+        <p class="footer-tagline">Solo photography studio based in Chicago. Available for projects across Chicagoland and beyond.</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Navigation</div>
+        <ul class="footer-links">
+          <li><a href="real-estate.html">Real Estate</a></li>
+          <li><a href="food-product.html">Food &amp; Product</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="about.html">About Me</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Socials</div>
+        <ul class="footer-social-links">
+          <li>
+            <a href="https://www.instagram.com/sv_media_co/" target="_blank" rel="noopener noreferrer" class="social-link">
+              <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+              </svg>
+              Instagram
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/seth-veloz-824939119/" target="_blank" rel="noopener noreferrer" class="social-link">
+              <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                <rect x="2" y="9" width="4" height="12"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+              LinkedIn
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <div class="footer-col-title">Contact</div>
+        <p>info@svmediaco.com</p>
+        <p>(331) 245-4709</p>
+        <p style="margin-top:14px;">Chicago, Illinois</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 SV Media Co. All rights reserved.</p>
+      <p>Designed with intention.</p>
+    </div>
   </footer>
 
 </body>

@@ -1,20 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>SV Media</title>
+  <title>SV Media — Freelance Photographer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600&family=Jost:ital,wght@0,200;0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="index.css">
 </head>
 <body>
 
-  <div class="cursor" id="cursor"></div>
-  <div class="cursor-ring" id="cursorRing"></div>
-
   <nav>
-    <a class="nav-logo" href="index.html"><span>SV</span> Media</a>
+    <a class="nav-logo" href="index.html">
+      <span class="nav-logo-text">SV Media</span>
+      <span class="nav-logo-sub">Freelance Photographer</span>
+    </a>
     <ul class="nav-links">
       <li><a href="real-estate.html">Real Estate</a></li>
       <li><a href="food-product.html">Food &amp; Product</a></li>
@@ -25,22 +25,28 @@
 
   <!-- HERO -->
   <section class="hero">
-    <div class="hero-bg"></div>
-    <div class="hero-texture"></div>
-    <div class="hero-watermark">Light</div>
-    <div class="hero-content">
-      <div class="hero-left">
-        <p class="hero-eyebrow">Chicago · Photography Studio</p>
-        <h1 class="hero-title">Every<br>Frame<br><em>Matters</em></h1>
-        <div class="hero-scroll">
-          <div class="scroll-line"></div>
-          Scroll to explore
-        </div>
+    <div class="hero-left">
+      <p class="hero-eyebrow">Chicago · Photography Studio</p>
+      <div class="hero-name">SV Media</div>
+      <div class="hero-sub">Freelance Photographer</div>
+      <p class="hero-desc">Solo photographer based in Chicago. Specializing in real estate, food &amp; product, and event photography that tells your story with clarity and intention.</p>
+      <a href="about.html" class="hero-cta">Meet Seth →</a>
+    </div>
+    <div class="hero-right">
+      <!-- Teal brushstroke circle echoing the logo -->
+      <div class="hero-circle">
+        <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M100 18 C148 16, 185 50, 184 100 C183 150, 148 184, 100 183 C52 182, 16 148, 17 100 C18 54, 52 20, 100 18 Z"
+            stroke="#31AFB5" stroke-width="7" fill="none"
+            stroke-linecap="round" stroke-linejoin="round"
+            style="opacity:0.18; stroke-dasharray: 2 4;"/>
+          <path d="M100 22 C145 20, 180 54, 179 100 C178 147, 144 180, 100 179 C55 178, 21 145, 22 100 C23 56, 56 24, 100 22 Z"
+            stroke="#31AFB5" stroke-width="12" fill="none"
+            stroke-linecap="round"
+            style="opacity:0.12;"/>
+        </svg>
       </div>
-      <div class="hero-right">
-        <p class="hero-desc">Solo photographer based in Chicago. Specializing in real estate, food &amp; product, and event photography.</p>
-        <a href="about.html" class="hero-cta">Meet Seth →</a>
-      </div>
+      <div class="hero-photo-placeholder"></div>
     </div>
   </section>
 
@@ -62,88 +68,90 @@
     </div>
   </div>
 
-  <!-- CATEGORIES -->
-  <section class="categories">
-    <div class="cat-header">
-      <h2 class="cat-title">Specialties</h2>
-      <a href="real-estate.html" class="cat-link">View All Work →</a>
+  <!-- SPECIALTIES -->
+  <section class="specialties">
+    <div class="spec-header">
+      <div>
+        <p class="section-eyebrow">What I Do</p>
+        <h2 class="section-title">Specialties</h2>
+        <div class="teal-line"></div>
+      </div>
+      <a href="real-estate.html" class="spec-view-all">View All Work →</a>
     </div>
-    <div class="cat-grid">
-      <a class="cat-card" href="real-estate.html">
-        <div class="cat-info">
-          <div class="cat-num">01 —</div>
-          <div class="cat-name">Real Estate</div>
-          <span class="cat-arrow">→</span>
-        </div>
+    <div class="spec-grid">
+      <a class="spec-card" href="real-estate.html">
+        <div class="spec-num">01 —</div>
+        <div class="spec-name">Real Estate</div>
+        <p class="spec-desc">Interiors, exteriors, and twilight shots that make listings impossible to scroll past.</p>
+        <span class="spec-arrow">→</span>
       </a>
-      <a class="cat-card" href="food-product.html">
-        <div class="cat-info">
-          <div class="cat-num">02 —</div>
-          <div class="cat-name">Food &amp; Product</div>
-          <span class="cat-arrow">→</span>
-        </div>
+      <a class="spec-card" href="food-product.html">
+        <div class="spec-num">02 —</div>
+        <div class="spec-name">Food &amp; Product</div>
+        <p class="spec-desc">Styled, lit, and composed to make your product the thing everyone wants.</p>
+        <span class="spec-arrow">→</span>
       </a>
-      <a class="cat-card" href="events.html">
-        <div class="cat-info">
-          <div class="cat-num">03 —</div>
-          <div class="cat-name">Events</div>
-          <span class="cat-arrow">→</span>
-        </div>
+      <a class="spec-card" href="events.html">
+        <div class="spec-num">03 —</div>
+        <div class="spec-name">Events</div>
+        <p class="spec-desc">Candid and editorial coverage that captures the energy of every occasion.</p>
+        <span class="spec-arrow">→</span>
       </a>
     </div>
   </section>
 
-  <!-- PHILOSOPHY -->
-  <section class="philosophy">
-    <div class="phil-left">
-      <div class="phil-image"></div>
-      <div class="phil-badge">
-        <div class="phil-badge-num">10+</div>
-        <div class="phil-badge-text">Years</div>
-      </div>
+  <!-- ABOUT STRIP -->
+  <section class="about-strip">
+    <div class="about-image">
+      <div class="about-image-inner"></div>
     </div>
-    <div class="phil-right">
-      <p class="phil-eyebrow">The Approach</p>
-      <h2 class="phil-title">Light is the<br><em>real medium</em></h2>
-      <p class="phil-text">I don't just point a camera at things — I study how light moves across a space, a plate, a face. That patient observation is what separates a photograph from a snapshot.</p>
-      <p class="phil-text">Every genre I work in demands something different. But the commitment to craft stays the same: slow down, see clearly, and make something worth keeping.</p>
-      <a href="about.html" class="phil-cta">About Seth →</a>
+    <div class="about-text">
+      <p class="section-eyebrow">The Approach</p>
+      <h2 class="section-title">Light is the<br>real medium</h2>
+      <div class="teal-line"></div>
+      <p class="about-body">I don't just point a camera at things — I study how light moves across a space, a plate, a face. That patient observation is what separates a photograph from a snapshot.</p>
+      <p class="about-body">Every genre demands something different. But the commitment to craft stays the same: slow down, see clearly, and make something worth keeping.</p>
+      <a href="about.html" class="about-cta">About Seth →</a>
     </div>
   </section>
 
   <!-- RECENT WORK -->
-  <section class="work-strip">
-    <div class="ws-header">
-      <h2 class="ws-title">Recent Work</h2>
-      <a href="real-estate.html" class="cat-link" style="color:var(--warm-mid);">Full Portfolio →</a>
+  <section class="recent-work">
+    <div class="rw-header">
+      <div>
+        <p class="section-eyebrow">Portfolio</p>
+        <h2 class="section-title">Recent Work</h2>
+        <div class="teal-line"></div>
+      </div>
+      <a href="real-estate.html" class="spec-view-all">Full Portfolio →</a>
     </div>
-    <div class="ws-grid">
-      <div class="ws-item">
-        <div class="ws-overlay"></div>
-        <div class="ws-info">
-          <div class="ws-cat">Real Estate</div>
-          <div class="ws-name">Gold Coast Penthouse</div>
+    <div class="rw-grid">
+      <div class="rw-item">
+        <div class="rw-overlay"></div>
+        <div class="rw-info">
+          <div class="rw-cat">Real Estate</div>
+          <div class="rw-name">Gold Coast Penthouse</div>
         </div>
       </div>
-      <div class="ws-item">
-        <div class="ws-overlay"></div>
-        <div class="ws-info">
-          <div class="ws-cat">Food &amp; Product</div>
-          <div class="ws-name">Artisan Coffee Series</div>
+      <div class="rw-item">
+        <div class="rw-overlay"></div>
+        <div class="rw-info">
+          <div class="rw-cat">Food &amp; Product</div>
+          <div class="rw-name">Artisan Coffee Series</div>
         </div>
       </div>
-      <div class="ws-item">
-        <div class="ws-overlay"></div>
-        <div class="ws-info">
-          <div class="ws-cat">Events</div>
-          <div class="ws-name">Chicago Gala 2024</div>
+      <div class="rw-item">
+        <div class="rw-overlay"></div>
+        <div class="rw-info">
+          <div class="rw-cat">Events</div>
+          <div class="rw-name">Chicago Gala 2024</div>
         </div>
       </div>
-      <div class="ws-item">
-        <div class="ws-overlay"></div>
-        <div class="ws-info">
-          <div class="ws-cat">Food &amp; Product</div>
-          <div class="ws-name">Luxury Olive Oil</div>
+      <div class="rw-item">
+        <div class="rw-overlay"></div>
+        <div class="rw-info">
+          <div class="rw-cat">Food &amp; Product</div>
+          <div class="rw-name">Luxury Olive Oil</div>
         </div>
       </div>
     </div>
@@ -152,9 +160,10 @@
   <!-- FOOTER -->
   <footer>
     <div class="footer-top">
-      <div class="footer-brand">
-        <div class="footer-logo-lg"><span>SV</span> Media</div>
-        <p class="footer-tagline">Solo photography studio based in Chicago. Available for projects across the Chicagoland.</p>
+      <div>
+        <div class="footer-logo-lg">SV Media</div>
+        <div class="footer-logo-sub">Freelance Photographer</div>
+        <p class="footer-tagline">Solo photography studio based in Chicago. Available for projects across Chicagoland and beyond.</p>
       </div>
       <div>
         <div class="footer-col-title">Navigation</div>
@@ -169,7 +178,7 @@
         <div class="footer-col-title">Socials</div>
         <ul class="footer-social-links">
           <li>
-            <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="social-link">
+            <a href="https://www.instagram.com/sv_media_co/" target="_blank" rel="noopener noreferrer" class="social-link">
               <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                 <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
                 <circle cx="12" cy="12" r="4"/>
@@ -179,15 +188,7 @@
             </a>
           </li>
           <li>
-            <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" class="social-link">
-              <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
-              </svg>
-              Facebook
-            </a>
-          </li>
-          <li>
-            <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-link">
+            <a href="https://www.linkedin.com/in/seth-veloz-824939119/" target="_blank" rel="noopener noreferrer" class="social-link">
               <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
                 <rect x="2" y="9" width="4" height="12"/>
@@ -202,7 +203,7 @@
         <div class="footer-col-title">Contact</div>
         <p>info@svmediaco.com</p>
         <p>(331) 245-4709</p>
-        <p style="margin-top:16px;">Chicago, Illinois</p>
+        <p style="margin-top:14px;">Chicago, Illinois</p>
       </div>
     </div>
     <div class="footer-bottom">
@@ -210,27 +211,6 @@
       <p>Designed with intention.</p>
     </div>
   </footer>
-
-  <script>
-    const cursor = document.getElementById('cursor');
-    const ring = document.getElementById('cursorRing');
-    let mx = 0, my = 0, rx = 0, ry = 0;
-
-    document.addEventListener('mousemove', e => {
-      mx = e.clientX; my = e.clientY;
-      cursor.style.left = mx + 'px';
-      cursor.style.top  = my + 'px';
-    });
-
-    function animateRing() {
-      rx += (mx - rx) * 0.12;
-      ry += (my - ry) * 0.12;
-      ring.style.left = rx + 'px';
-      ring.style.top  = ry + 'px';
-      requestAnimationFrame(animateRing);
-    }
-    animateRing();
-  </script>
 
 </body>
 </html>
